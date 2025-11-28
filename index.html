@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Tarzan Forest Simulation (Mobile)</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Load Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Load Simplex Noise for Terrain -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/simplex-noise/2.4.0/simplex-noise.min.js"></script>
+</head>
+<body>
+    <div id="loading">Generating Jungle...</div>
+    <div id="game-over">GAME OVER<br><span style="font-size:20px; color:white;">(ချောက်ထဲပြုတ်ကျသွားပါပြီ)</span></div>
+    
+    <div id="ui-container">
+        <div>Health</div>
+        <div class="bar-container"><div id="health-bar"></div></div>
+        <div>Stamina</div>
+        <div class="bar-container"><div id="stamina-bar"></div></div>
+        <h2 id="boss-text" style="display:none; color: #ff4444; text-align: center; width: 100vw; position: fixed; top: 10%; left: 0; pointer-events: none;">LION FIGHT!</h2>
+    </div>
+
+    <div id="minimap-container">
+        <canvas id="minimap"></canvas>
+    </div>
+
+    <!-- Mobile Controls UI -->
+    <div id="mobile-controls">
+        <div class="control-zone" id="zone-left">
+            <div id="joystick-wrapper">
+                <div id="joystick-stick"></div>
+            </div>
+        </div>
+        <div class="control-zone" id="zone-right">
+            <div id="btn-jump" class="action-btn">JUMP</div>
+            <div id="btn-attack" class="action-btn">FIGHT</div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

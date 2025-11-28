@@ -1,0 +1,102 @@
+        body { margin: 0; overflow: hidden; background-color: #051a05; font-family: 'Comic Sans MS', cursive, sans-serif; touch-action: none; }
+        #ui-container {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            color: white;
+            text-shadow: 2px 2px 0 #000;
+            pointer-events: none;
+            z-index: 10;
+        }
+        .bar-container {
+            width: 150px;
+            height: 15px;
+            background: #333;
+            margin-bottom: 5px;
+            border: 2px solid #fff;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        #health-bar { width: 100%; height: 100%; background: #e74c3c; transition: width 0.2s; }
+        #stamina-bar { width: 100%; height: 100%; background: #f1c40f; transition: width 0.2s; }
+        #minimap-container {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            width: 100px;
+            height: 100px;
+            background: rgba(0, 0, 0, 0.5);
+            border: 2px solid #4a3b2a;
+            border-radius: 50%;
+            overflow: hidden;
+            z-index: 10;
+        }
+        #minimap { width: 100%; height: 100%; }
+        #loading {
+            position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+            color: #fff; font-size: 24px; pointer-events: none;
+        }
+        #game-over {
+            position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+            color: red; font-size: 40px; font-weight: bold; 
+            text-shadow: 3px 3px 0 #000; display: none; pointer-events: none;
+            z-index: 30;
+        }
+        
+        /* --- MOBILE CONTROLS CSS --- */
+        #mobile-controls {
+            position: absolute;
+            bottom: 20px;
+            left: 0;
+            width: 100%;
+            height: 150px;
+            display: flex;
+            justify-content: space-between;
+            padding: 0 30px;
+            box-sizing: border-box;
+            pointer-events: none; /* Let touches pass through empty spaces */
+            z-index: 20;
+        }
+        .control-zone {
+            pointer-events: auto;
+            display: flex;
+            align-items: flex-end;
+        }
+        /* Joystick */
+        #joystick-wrapper {
+            width: 120px;
+            height: 120px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            position: relative;
+            touch-action: none;
+        }
+        #joystick-stick {
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.6);
+            border-radius: 50%;
+            position: absolute;
+            top: 35px;
+            left: 35px;
+            pointer-events: none;
+        }
+        /* Buttons */
+        .action-btn {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            border: 2px solid white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            color: white;
+            margin-left: 15px;
+            user-select: none;
+            touch-action: none;
+        }
+        #btn-jump { background: rgba(0, 100, 255, 0.4); margin-bottom: 20px; }
+        #btn-attack { background: rgba(255, 50, 0, 0.4); }
+        #btn-jump:active, #btn-attack:active { transform: scale(0.95); opacity: 0.8; }
